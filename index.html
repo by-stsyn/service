@@ -80,6 +80,22 @@
     (function(w,d,n,c){w.CalltouchDataObject=n;w[n]=function(){w[n]["callbacks"].push(arguments)};if(!w[n]["callbacks"]){w[n]["callbacks"]=[]}w[n]["loaded"]=false;if(typeof c!=="object"){c=[c]}w[n]["counters"]=c;for(var i=0;i<c.length;i+=1){p(c[i])}function p(cId){var a=d.getElementsByTagName("script")[0],s=d.createElement("script"),i=function(){a.parentNode.insertBefore(s,a)},m=typeof Array.prototype.find === 'function',n=m?"init-min.js":"init.js";s.async=true;s.src="https://mod.calltouch.ru/"+n+"?id="+cId;if(w.opera=="[object Opera]"){d.addEventListener("DOMContentLoaded",i,false)}else{i()}}})(window,document,"ct","26272840");
     </script>
     <!-- calltouch -->
+
+    <!-- Begin Online-Chat {literal} -->
+    <script>
+        (function(){(function c(d,w,m,i) {
+            window.supportAPIMethod = m;
+            var s = d.createElement('script');
+            s.id = 'supportScript'; 
+            s.async = true;
+            var id = '9afbc68ed9d06c48785a5b9c40c15bcc';
+            s.src = (!i ? 'https://zcdn.ru/support/support.js' : 'https://static.site-chat.me/support/support.int.js') + '?h=' + id;
+            s.onerror = i ? undefined : function(){c(d,w,m,true)};
+            w[m] = w[m] ? w[m] : function(){(w[m].q = w[m].q ? w[m].q : []).push(arguments);};
+            (d.head ? d.head : d.body).appendChild(s);
+        })(document,window,'OnlineChat')})();
+    </script>
+    <!-- {/literal} End Online-Chat -->
   </head>
   <body>
     <noscript><div><img src="https://mc.yandex.ru/watch/110944517" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
